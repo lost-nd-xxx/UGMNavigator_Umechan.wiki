@@ -7,3 +7,6 @@
 
 ## ダウンロード
 * [こちらからどうぞ。](https://github.com/lost-nd-xxx/UGMNavigator_Umechan/releases/latest/download/UGMNavigator_Umechan.nar)
+
+## 二次創作などについてのガイドライン
+* [こちらの文書をお読みください。](https://github.com/lost-nd-xxx/UGMNavigator_Umechan/wiki/fanwork_guidelines)
